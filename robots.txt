@@ -1,0 +1,8 @@
+# Cloudsphere LLC
+# Search Engine Crawling Policy
+
+User-agent: *
+Allow: /
+
+# XML Sitemap
+Sitemap: https://cloudsphere.tech/sitemap.xml
