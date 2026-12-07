@@ -17,10 +17,119 @@
   <link rel="stylesheet" href="assets/theme/css/style.css">
   <link rel="preload" href="https://fonts.googleapis.com/css?family=Inter:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i&display=swap"></noscript>
-  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css?v=BhtuzR"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css?v=BhtuzR" type="text/css">
+  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css?v=O6pbR6"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css?v=O6pbR6" type="text/css">
 
   
-  
+  <script>
+(function () {
+    function improveScrollAccessibility() {
+        const control = document.querySelector(
+            '#scrollToTop a'
+        );
+
+        if (control) {
+            control.setAttribute(
+                'aria-label',
+                'Back to top'
+            );
+        }
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener(
+            'DOMContentLoaded',
+            improveScrollAccessibility
+        );
+    } else {
+        improveScrollAccessibility();
+    }
+})();
+</script>
+<script>
+(function () {
+    function improveAccessibility() {
+        const decorativeContainers = [
+            '.cs-about-overview-icon',
+            '.cs-about-experience-icon',
+            '.cs-about-tech-icon',
+            '.cs-about-industries-icon',
+            '.cs-about-philosophy-icon',
+            '.cs-why-icon',
+            '.cs-scale-icon',
+            '.cs-cv-icon',
+            '.cs-cv-credential',
+            '.cs-eh-icon',
+            '.cs-ca-icon',
+            '.cs-cs-icon',
+            '.cs-ct-icon',
+            '.cs-ce-icon',
+            '.cs-ce-trust-icon',
+            '.cs-cc-icon',
+            '.cs-vi-icon',
+            '.cs-cvtech-icon',
+            '.cs-cveng-icon',
+            '.cs-cvc-icon',
+            '.cs-cvw-icon',
+            '.cs-cvt-icon',
+            '.cs-cve-icon',
+            '.cs-contact-privacy',
+            '.cs-contact-info-icon',
+            '.cs-engagement-icon',
+            '.cs-process-icon',
+            '.cs-dc-icon',
+            '.cs-di-icon',
+            '.cs-dt-icon',
+            '.cs-ent-challenge-icon',
+            '.cs-ent-solution-icon',
+            '.cs-ent-arch-icon',
+            '.cs-ent-tech-icon',
+            '.cs-ee-icon',
+            '.cs-ph-trust',
+            '.cs-rc-icon',
+            '.cs-id-icon',
+            '.cs-rt-icon',
+            '.cs-re-icon',
+            '.cs-phase-icon',
+            '.cs-smb-ch-icon',
+            '.cs-smb-sol-icon',
+            '.cs-smb-icon',
+            '.cs-sp-icon',
+            '.cs-smb-eng-icon',
+            '.cs-vcap-icon',
+            '.cs-vcloud-icon',
+            '.cs-vtech-icon',
+            '.cs-veng-icon'
+        ];
+
+        const selector = decorativeContainers
+            .map(item => item + ' svg')
+            .join(', ');
+
+        document.querySelectorAll(selector).forEach(svg => {
+            if (
+                svg.getAttribute('viewBox') === '0 0 24 24' &&
+                !svg.hasAttribute('role') &&
+                !svg.hasAttribute('aria-label') &&
+                !svg.hasAttribute('aria-labelledby') &&
+                !svg.querySelector('title, desc, a') &&
+                !svg.hasAttribute('tabindex')
+            ) {
+                svg.setAttribute('aria-hidden', 'true');
+                svg.setAttribute('focusable', 'false');
+            }
+        });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener(
+            'DOMContentLoaded',
+            improveAccessibility
+        );
+    } else {
+        improveAccessibility();
+    }
+})();
+</script>
   <!-- Cloudsphere SEO Metadata -->
 
 <link rel="canonical" href="https://cloudsphere.tech/contact.html">
@@ -55,9 +164,9 @@
             <div class="navbar-brand">
 
                 <span class="navbar-logo">
-                    <a href="index.html">
-                        <img src="assets/images/logo2-96x96.jpg" alt="Cloudsphere Logo" style="height: 3rem;">
-                    </a>
+                    <a href="index.html" aria-label="Cloudsphere Home">
+    <img src="assets/images/logo2-96x96.jpg" alt="Cloudsphere" style="height: 3rem;">
+</a>
                 </span>
 
                 <span class="navbar-caption-wrap">
